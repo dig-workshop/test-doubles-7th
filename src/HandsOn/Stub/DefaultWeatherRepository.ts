@@ -1,5 +1,5 @@
+// !!!このファイルは変更しないでください!!!
 import {Weather, WeatherRepository} from './Types'
-
 
 export default class DefaultWeatherRepository implements WeatherRepository {
     async getByCity(city: string): Promise<Weather> {

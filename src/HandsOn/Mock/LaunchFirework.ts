@@ -10,6 +10,6 @@ export class LaunchFireworkImpl implements LaunchFireworkSystem {
     }
 
     launch() {
-        // テストが通るように実装してください
+        // TODO③: テストが通るように実装してください
     }
 }

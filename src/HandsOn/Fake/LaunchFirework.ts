@@ -10,10 +10,11 @@ export class LaunchFireworkImpl implements LaunchFireworkSystem {
     }
 
     login(userId: string) {
-        // テストが通るように実装してください
+        // TODO④: userIdを使ってauthServerのloginを呼び出してログイン処理を行うように実装してください
     }
 
     async launchBy(userId: string) {
-        // テストが通るように実装してください
+        // TODO⑤: userIdを使ってauthServerからgetUserを呼び出してユーザー情報が取得できた場合のみfireメソッドを呼び出すように書き換えてください
+        this.firework.fire()
     }
 }

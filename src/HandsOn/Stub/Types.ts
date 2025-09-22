@@ -1,3 +1,4 @@
+// !!!このファイルは変更しないでください!!!
 export enum Weather {
     SUNNY,
     CLOUDY,

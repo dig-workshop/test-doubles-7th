@@ -1,15 +1,10 @@
+// !!!このファイルは変更しないでください!!!
 import {MockFirework} from './MockFirework'
 import {LaunchFireworkImpl} from './LaunchFirework'
 import SpyFirework from './SpyFirework'
 
-// また仕様が変わって、打ち上げられなかった場合に花火を無効化するようににdisableメソッドを呼ぶことになりました。
-// そのため、打ち上げられるテストケースでは、fireが呼ばれることに加えて、disableが呼ばれていないことも合わせてテストしたいです。
-// 打ち上げられないテストケースも同様に、fireが呼ばれないことに加えて、disableが呼ばれていることを合わせてテストします。
-// Spyをそのように書き換えると、リファクタリングの必要があることに気づきます。
-// リファクタリングの結果、Spyにアサートが含まれることとなりましたが、それはもうすでにSpyではなくMock（自己検証するSpy）です。
-
 describe('花火打ち上げシステム（LaunchFireworkImpl）のテスト', () => {
-//Todo まずはSpyFireworkを修正して、LaunchFireworkを実装してください。
+//TODO: まずは SpyFirework を修正して、LaunchFirework を実装してください。
     describe('リファクタ前', () => {
         it('正しいpasswordが設定されている場合、花火を打ち上げて中止はしないこと', () => {
             const spyFirework = new SpyFirework()
@@ -37,7 +32,8 @@ describe('花火打ち上げシステム（LaunchFireworkImpl）のテスト', (
             expect(spyFirework.disable_wasCalled).toBeTruthy()
         })
     })
-//Todo MockFireworkを使ってリファクタしてください。初めはMockFireworkが未実装のため何でも通ってしまうテストになってしまっています。
+// TODO: 上記のテストが通るように実装できたら、今度は SpyFirework を使わず MockFirework を使ってリファクタしてください。
+// ※初めはMockFireworkが未実装のため何でも通ってしまうテストになってしまっています。
     describe('リファクタ後', () => {
         it('正しいpasswordが設定されている場合、花火を打ち上げて中止はしないこと', () => {
             const mockFirework = new MockFirework()

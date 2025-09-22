@@ -1,3 +1,4 @@
+// !!!このファイルは変更しないでください!!!
 import {CheckPassword} from "./Types";
 
 export class DefaultCheckedPassword implements CheckPassword{

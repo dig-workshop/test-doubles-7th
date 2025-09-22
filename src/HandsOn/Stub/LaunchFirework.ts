@@ -1,4 +1,4 @@
-import {LaunchFireworkSystem, WeatherRepository} from './Types'
+import {LaunchFireworkSystem, Weather, WeatherRepository} from './Types'
 
 
 export class LaunchFireworkImpl implements LaunchFireworkSystem {
@@ -9,7 +9,8 @@ export class LaunchFireworkImpl implements LaunchFireworkSystem {
     }
 
     async launch(city: string): Promise<string> {
-        // テストが通るように書き換えてください
+        // TODO①:最初の晴れの時のテストが通るように書き換えてください
+        // TODO③:weatherRepositoryのgetByCityメソッドの返り値によって返す値を変え、晴れの時以外もテストが通るように書き換えてください
         return Promise.resolve('')
     }
 }

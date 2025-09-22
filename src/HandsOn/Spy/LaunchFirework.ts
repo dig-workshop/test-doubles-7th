@@ -1,5 +1,6 @@
 import {LaunchFireworkSystem, Firework} from './Types'
 
+//TODO: テストが通るようにlaunchメソッドを実装してください
 export class LaunchFireworkImpl implements LaunchFireworkSystem {
     firework: Firework
     password: string
@@ -10,6 +11,6 @@ export class LaunchFireworkImpl implements LaunchFireworkSystem {
     }
 
     launch() {
-        //テストが通るように実装してください
+        //TODO②: パスワードが正しい場合にだけfire()が呼ばれるような実装をしてください
     }
 }

@@ -1,3 +1,4 @@
+// !!!このファイルは変更しないでください!!!
 import { LaunchFireworkSystem, Firework, CheckPassword } from './Types'
 
 export class LaunchFireworkImpl implements LaunchFireworkSystem {

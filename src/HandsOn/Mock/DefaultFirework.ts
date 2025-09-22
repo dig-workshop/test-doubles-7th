@@ -1,3 +1,4 @@
+// !!!このファイルは変更しないでください!!!
 import {Firework} from './Types'
 
 export default class DefaultFirework implements Firework {

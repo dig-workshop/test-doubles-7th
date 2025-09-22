@@ -1,3 +1,4 @@
+// !!!このファイルは変更しないでください!!!
 export type Firework = {
     fire: () => void
 }

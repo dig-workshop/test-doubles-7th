@@ -17,7 +17,6 @@ function App() {
         // 花火が打ち上げられたら花火のムービー
         if (launchResult === "花火を打ち上げました") {
             const fireworkVideo = document.getElementById("fireworkR18") as HTMLIFrameElement
-            // const fireworkVideo = document.getElementById("fireworkR6") as HTMLIFrameElement
             fireworkVideo.src += '?autoplay=1';
             fireworkVideo.hidden = false
             const buttonElement = document.getElementById("button") as HTMLAnchorElement
