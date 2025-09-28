@@ -1,6 +1,7 @@
 import {Weather, WeatherRepository} from "./Types"
 
-// 正しくSpyの役割を果たすように書き換えてください
+// !!!spyのrepositoryはstubでは使わないため削除する
+// TODO: 正しくSpyの役割を果たすように書き換えてください
 export class SpyWeatherRepository implements WeatherRepository {
     getByCity_arg = ''
 

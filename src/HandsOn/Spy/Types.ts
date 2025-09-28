@@ -1,10 +1,12 @@
 // !!!このファイルは変更しないでください!!!
 export type Firework = {
-    fire: () => void　
+    fire: () => void
+}
+
+export type Auth = {
+    authenticate: (username: string,  password: string) => boolean
 }
 
 export type LaunchFireworkSystem = {
-    password: string
-    firework: Firework
-    launch: () => void
+    launch: (firework: Firework, auth: Auth) => void
 }

@@ -11,5 +11,5 @@ export type WeatherRepository = {
 
 export type LaunchFireworkSystem = {
     weatherRepository: WeatherRepository
-    launch: (city: string) => Promise<string>
+    launch: (city: string) => Promise<boolean>
 }
